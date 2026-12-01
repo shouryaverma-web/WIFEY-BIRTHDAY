@@ -1,0 +1,409 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7c5dc">
+  <meta name="description" content="A magical birthday world made especially for Anshika.">
+
+  <title>Anshika — My Little Teddy World 🧸</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Caveat:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+  <main class="experience" id="experience">
+
+    <!-- BACKGROUND WORLD -->
+    <div class="world-background"></div>
+    <div class="world-stars" id="worldStars"></div>
+    <div class="world-particles" id="worldParticles"></div>
+
+    <!-- FIXED HEADER -->
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Anshika's world">
+        <span class="brand-icon">🧸</span>
+        <span>ANSHIKA'S WORLD</span>
+      </a>
+
+      <div class="scene-counter">
+        <span id="currentScene">01</span>
+        <span class="counter-line"></span>
+        <span>08</span>
+      </div>
+    </header>
+
+    <!-- MAIN SCENES -->
+    <div class="scene-container" id="sceneContainer">
+
+      <!-- SCENE 1: INTRO -->
+      <section class="scene scene-intro active" data-scene="0" aria-label="Welcome">
+
+        <div class="scene-orb orb-one"></div>
+        <div class="scene-orb orb-two"></div>
+
+        <div class="scene-heading">
+          <span class="eyebrow">✦ A LITTLE WORLD MADE JUST FOR YOU ✦</span>
+          <h1>Welcome, <span>Anshika!</span></h1>
+          <p>Somewhere between dreams and magic, a little world is waiting for you.</p>
+        </div>
+
+        <div class="teddy-stage">
+          <div class="platform-shadow"></div>
+          <div class="teddy-mount" data-teddy="main"></div>
+          <span class="floating-decor decor-heart">💗</span>
+          <span class="floating-decor decor-star">✨</span>
+          <span class="floating-decor decor-flower">🌸</span>
+        </div>
+
+        <div class="scene-caption">A tiny adventure. A thousand little smiles.</div>
+      </section>
+
+      <!-- SCENE 2: BIRTHDAY -->
+      <section class="scene scene-birthday" data-scene="1" aria-label="Birthday celebration">
+
+        <div class="scene-heading">
+          <span class="eyebrow">✦ THE MOST SPECIAL DAY ✦</span>
+          <h1>Happy Birthday!</h1>
+          <p>Today, the whole little world celebrates you.</p>
+        </div>
+
+        <div class="birthday-world">
+          <div class="birthday-balloon balloon-one">🎈</div>
+          <div class="birthday-balloon balloon-two">🎈</div>
+          <div class="birthday-balloon balloon-three">🎈</div>
+
+          <div class="cake-scene">
+            <div class="cake-candle"><span></span></div>
+            <div class="cake-top"></div>
+            <div class="cake-middle"></div>
+            <div class="cake-bottom"></div>
+            <div class="cake-plate"></div>
+          </div>
+
+          <div class="teddy-mount birthday-teddy" data-teddy="birthday"></div>
+        </div>
+
+        <div class="scene-caption">02 December — a day worth celebrating! 🎂</div>
+      </section>
+
+      <!-- SCENE 3: GARDEN -->
+      <section class="scene scene-garden" data-scene="2" aria-label="Teddy's garden">
+
+        <div class="scene-heading">
+          <span class="eyebrow">✦ A PLACE FULL OF LITTLE DREAMS ✦</span>
+          <h1>Teddy's Garden</h1>
+          <p>Every flower has a story, and every butterfly carries a wish.</p>
+        </div>
+
+        <div class="garden-world">
+          <div class="garden-rainbow"></div>
+          <div class="garden-tree tree-left">🌳</div>
+          <div class="garden-tree tree-right">🌳</div>
+
+          <span class="garden-butterfly butterfly-one">🦋</span>
+          <span class="garden-butterfly butterfly-two">🦋</span>
+
+          <span class="garden-flower flower-one">🌷</span>
+          <span class="garden-flower flower-two">🌼</span>
+          <span class="garden-flower flower-three">🌸</span>
+          <span class="garden-flower flower-four">🌻</span>
+
+          <div class="teddy-mount garden-teddy" data-teddy="garden"></div>
+        </div>
+
+        <div class="scene-caption">A garden as lovely as your smile.</div>
+      </section>
+
+      <!-- SCENE 4: REASONS -->
+      <section class="scene scene-reasons" data-scene="3" aria-label="Reasons you are special">
+
+        <div class="scene-heading">
+          <span class="eyebrow">✦ LITTLE THINGS THAT MAKE YOU SPECIAL ✦</span>
+          <h1>Why You're Special</h1>
+          <p>Ten little reasons. And a million more that words cannot explain.</p>
+        </div>
+
+        <div class="reasons-grid" id="reasonsGrid"></div>
+
+        <div class="scene-caption">You make the world a little brighter. 💗</div>
+      </section>
+
+      <!-- SCENE 5: LOVE LETTER -->
+      <section class="scene scene-letter" data-scene="4" aria-label="A special letter">
+
+        <div class="scene-heading">
+          <span class="eyebrow">✦ A LITTLE MESSAGE FROM THE HEART ✦</span>
+          <h1>A Letter For You</h1>
+          <p>Something special has been written just for you.</p>
+        </div>
+
+        <div class="letter-world">
+
+          <div class="envelope" id="envelope">
+            <div class="envelope-back"></div>
+
+            <article class="letter-paper" id="letterPaper">
+              <div class="letter-inner">
+                <span class="letter-kicker">A LITTLE LETTER FOR YOU</span>
+                <h2>Dear Anshika,</h2>
+
+                <p>
+                  I wanted to make something more than just a birthday
+                  wish. A little world where every colour, every flower
+                  and every tiny star reminds you how special you are.
+                </p>
+
+                <p>
+                  May you always have reasons to smile, courage to chase
+                  your dreams and beautiful memories to look back on.
+                  Never stop being the wonderful person you are.
+                </p>
+
+                <p class="letter-shayari">
+                  Teri hasi se roshan har ek shaam rahe,<br>
+                  Tere khwabon ke naam har ek mukaam rahe.<br>
+                  Khushiyon se bhari ho zindagi teri,<br>
+                  Har din tere liye ek naya inaam rahe.
+                </p>
+
+                <h3>I LOVE YOU, WIFEY! 💗</h3>
+                <p class="letter-signature">Your Husband, Shourya ❤️</p>
+              </div>
+            </article>
+
+            <div class="envelope-flap"></div>
+            <div class="envelope-front"></div>
+            <div class="envelope-seal">💗</div>
+          </div>
+
+          <button class="action-button letter-open-button" id="openLetter">
+            OPEN MY LETTER <span>💌</span>
+          </button>
+
+          <p class="letter-hint" id="letterHint">Tap the button to open your little surprise.</p>
+        </div>
+      </section>
+
+      <!-- SCENE 6: I LOVE YOU -->
+      <section class="scene scene-love" data-scene="5" aria-label="Love message">
+
+        <div class="scene-heading">
+          <span class="eyebrow">✦ ONE LITTLE THING I WANT YOU TO KNOW ✦</span>
+          <h1>Just For You</h1>
+          <p>Some feelings deserve their own little universe.</p>
+        </div>
+
+        <div class="love-world">
+          <div class="love-glow"></div>
+          <div class="teddy-mount love-teddy" data-teddy="love"></div>
+          <div class="love-heart">💗</div>
+          <div class="love-message">
+            <h2>I LOVE YOU</h2>
+            <h3>ANSHIKA</h3>
+            <p>Today, tomorrow and in every little story.</p>
+          </div>
+        </div>
+
+        <div class="scene-caption">Sending you a universe full of hearts. 💕</div>
+      </section>
+
+      <!-- SCENE 7: GIFT -->
+      <section class="scene scene-gift" data-scene="6" aria-label="Birthday gift">
+
+        <div class="scene-heading">
+          <span class="eyebrow">✦ SOMETHING IS WAITING FOR YOU ✦</span>
+          <h1>A Little Surprise</h1>
+          <p>Every special day deserves a little magic.</p>
+        </div>
+
+        <div class="gift-world">
+          <div class="gift-sparkles">✨</div>
+
+          <div class="gift-box" id="giftBox">
+            <div class="gift-lid">
+              <span class="gift-bow">🎀</span>
+            </div>
+            <div class="gift-body">
+              <span class="gift-ribbon"></span>
+              <span class="gift-heart">💗</span>
+            </div>
+          </div>
+
+          <div class="gift-reveal" id="giftReveal">
+            <span>🌸</span>
+            <h2>You deserve all the happiness!</h2>
+            <p>Keep shining, keep smiling and keep dreaming.</p>
+          </div>
+        </div>
+
+        <button class="action-button gift-open-button" id="openGift">
+          OPEN YOUR GIFT <span>🎁</span>
+        </button>
+      </section>
+
+      <!-- SCENE 8: FINALE -->
+      <section class="scene scene-finale" data-scene="7" aria-label="Final birthday message">
+
+        <div class="final-glow"></div>
+
+        <div class="scene-heading">
+          <span class="eyebrow">✦ AND THIS IS JUST THE BEGINNING ✦</span>
+          <h1>Stay Magical!</h1>
+          <p>May your every tomorrow be more beautiful than today.</p>
+        </div>
+
+        <div class="final-world">
+          <div class="teddy-mount finale-teddy" data-teddy="final"></div>
+          <div class="final-hearts">💗 💕 💖</div>
+
+          <div class="final-message">
+            <h2>I LOVE YOU, WIFEY!</h2>
+            <p>Your Husband, Shourya ❤️</p>
+          </div>
+        </div>
+
+        <div class="scene-caption">Happy Birthday, Anshika! 🧸</div>
+      </section>
+
+    </div>
+
+    <!-- SCENE NAVIGATION -->
+    <nav class="scene-navigation" aria-label="Scene navigation">
+      <button class="nav-button back-button" id="backButton" disabled>
+        ← BACK
+      </button>
+
+      <button class="nav-button next-button" id="nextButton">
+        ENTER MY WORLD →
+      </button>
+    </nav>
+
+    <!-- PROGRESS INDICATORS -->
+    <div class="scene-progress" id="sceneProgress" aria-label="Experience progress">
+      <button class="progress-dot active" data-go="0" aria-label="Scene 1"></button>
+      <button class="progress-dot" data-go="1" aria-label="Scene 2"></button>
+      <button class="progress-dot" data-go="2" aria-label="Scene 3"></button>
+      <button class="progress-dot" data-go="3" aria-label="Scene 4"></button>
+      <button class="progress-dot" data-go="4" aria-label="Scene 5"></button>
+      <button class="progress-dot" data-go="5" aria-label="Scene 6"></button>
+      <button class="progress-dot" data-go="6" aria-label="Scene 7"></button>
+      <button class="progress-dot" data-go="7" aria-label="Scene 8"></button>
+    </div>
+
+    <!-- EFFECT LAYER -->
+    <div class="effect-layer" id="effectLayer"></div>
+
+  </main>
+
+  <!-- ORIGINAL TEDDY CHARACTER TEMPLATE -->
+  <template id="teddyTemplate">
+    <svg class="teddy-svg" viewBox="0 0 300 340" role="img" aria-label="Cute teddy bear">
+
+      <defs>
+        <linearGradient id="fur" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#eec39c"/>
+          <stop offset="55%" stop-color="#c98d68"/>
+          <stop offset="100%" stop-color="#986045"/>
+        </linearGradient>
+
+        <linearGradient id="bellyFur" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#fff0d9"/>
+          <stop offset="100%" stop-color="#e8c5a2"/>
+        </linearGradient>
+
+        <radialGradient id="nose">
+          <stop offset="0%" stop-color="#79504a"/>
+          <stop offset="100%" stop-color="#3f2828"/>
+        </radialGradient>
+
+        <filter id="teddyShadow" x="-30%" y="-30%" width="160%" height="160%">
+          <feGaussianBlur stdDeviation="5"/>
+        </filter>
+      </defs>
+
+      <!-- Shadow -->
+      <ellipse cx="150" cy="320" rx="83" ry="12"
+        fill="#62404e" opacity=".22" filter="url(#teddyShadow)"/>
+
+      <!-- Ears -->
+      <g class="teddy-ears">
+        <circle cx="83" cy="82" r="43" fill="url(#fur)"/>
+        <circle cx="217" cy="82" r="43" fill="url(#fur)"/>
+        <circle cx="83" cy="82" r="25" fill="#d88f91"/>
+        <circle cx="217" cy="82" r="25" fill="#d88f91"/>
+      </g>
+
+      <!-- Legs -->
+      <ellipse cx="105" cy="285" rx="47" ry="34" fill="url(#fur)"/>
+      <ellipse cx="195" cy="285" rx="47" ry="34" fill="url(#fur)"/>
+
+      <!-- Body -->
+      <ellipse cx="150" cy="221" rx="82" ry="95" fill="url(#fur)"/>
+      <ellipse cx="150" cy="230" rx="49" ry="61" fill="url(#bellyFur)"/>
+
+      <!-- Arms -->
+      <g class="teddy-arms">
+        <ellipse class="teddy-arm teddy-arm-left"
+          cx="73" cy="203" rx="27" ry="62"
+          fill="url(#fur)" transform="rotate(28 73 203)"/>
+
+        <ellipse class="teddy-arm teddy-arm-right"
+          cx="227" cy="203" rx="27" ry="62"
+          fill="url(#fur)" transform="rotate(-28 227 203)"/>
+      </g>
+
+      <!-- Face -->
+      <ellipse cx="150" cy="136" rx="102" ry="91" fill="url(#fur)"/>
+
+      <!-- Muzzle -->
+      <ellipse cx="150" cy="169" rx="49" ry="36" fill="url(#bellyFur)"/>
+
+      <!-- Eyes -->
+      <g fill="#3d2929">
+        <ellipse cx="111" cy="131" rx="8" ry="12"/>
+        <ellipse cx="189" cy="131" rx="8" ry="12"/>
+      </g>
+
+      <g fill="#fff">
+        <circle cx="113" cy="127" r="3.5"/>
+        <circle cx="191" cy="127" r="3.5"/>
+      </g>
+
+      <!-- Cheeks -->
+      <ellipse cx="88" cy="161" rx="16" ry="9" fill="#e98e9c" opacity=".65"/>
+      <ellipse cx="212" cy="161" rx="16" ry="9" fill="#e98e9c" opacity=".65"/>
+
+      <!-- Nose -->
+      <ellipse cx="150" cy="161" rx="12" ry="9" fill="url(#nose)"/>
+
+      <!-- Smile -->
+      <path d="M150 169 Q137 188 125 176 M150 169 Q163 188 175 176"
+        fill="none" stroke="#75463e" stroke-width="3.5" stroke-linecap="round"/>
+
+      <!-- Bow -->
+      <g class="teddy-bow">
+        <path d="M142 49 Q107 22 110 54 Q115 78 145 60Z"
+          fill="#ff8eb8" stroke="#fff0f5" stroke-width="3"/>
+        <path d="M158 49 Q193 22 190 54 Q185 78 155 60Z"
+          fill="#ff8eb8" stroke="#fff0f5" stroke-width="3"/>
+        <circle cx="150" cy="55" r="10" fill="#ffd1e2"/>
+      </g>
+
+      <!-- Tiny heart -->
+      <path d="M150 238 C136 222 119 236 150 261 C181 236 164 222 150 238Z"
+        fill="#e889ad" opacity=".8"/>
+
+    </svg>
+  </template>
+
+</body>
+</html>
